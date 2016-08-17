@@ -2,12 +2,11 @@
 
 ## We are using this:
 
-[graphql-sequelize and Relay](https://github.com/mickhansen/graphql-sequelize)
+[graphql-sequelize](https://github.com/mickhansen/graphql-sequelize)
 
-
+***
 
 [PostGraphQL](https://github.com/calebmer/postgraphql) looks interesting.
-
 
 
 ### Info
