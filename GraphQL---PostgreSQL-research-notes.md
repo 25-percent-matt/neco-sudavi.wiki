@@ -1,12 +1,18 @@
 ### Possible resources
 
+## We are using this:
+
 [graphql-sequelize and Relay](https://github.com/mickhansen/graphql-sequelize)
+
+
 
 [PostGraphQL](https://github.com/calebmer/postgraphql) looks interesting.
 
 
 
 ### Info
+
+[SQL query via URL](http://postgrest.com/api/reading/)
 
 [How to connect GraphQL and PostgreSQL](http://stackoverflow.com/questions/35940528/how-to-connect-graphql-and-postresql)
 
