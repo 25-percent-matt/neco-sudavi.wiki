@@ -1,5 +1,4 @@
-* [`Angular Docs`](https://angularjs.org/)
-*   - this example can be found in the docs
+* [`Angular Docs`](https://angularjs.org/)  - this example can be found in the docs
 * [`Angular 1 UI-Router Example`](https://github.com/drewpchannel/simple-angular-router-example)
 * [`Angular 1 Counter Example`](https://github.com/drewpchannel/angular-counter-example)
 
