@@ -19,7 +19,7 @@ Note: there are 2 examples here, scroll down for the second one
 
 ### Sample data
 
-"Age","Age",13613,87.15,
+> "Age","Age",13613,87.15,
 "AttendedBootcamp","Attended Bootcamp",15380,98.46,
 "BootcampFinish","Finished Bootcamp",933,5.97,
 "BootcampFullJobAfter","Post-Bootcamp Fulltime Job",635,4.07,
