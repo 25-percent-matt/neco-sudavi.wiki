@@ -13,3 +13,5 @@
 [What makes us happy?](http://charts.animateddata.co.uk/whatmakesushappy/) Nice interface
 
 [Journals](http://neuralengr.com/asifr/journals/) Nice use of color & size
+
+[Several examples at once](http://hijiangtao.github.io/ss-vis-component/)
