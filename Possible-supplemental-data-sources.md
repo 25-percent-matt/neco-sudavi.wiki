@@ -1,4 +1,4 @@
-[O'Reilly 2016 Developer Salary Survey](https://medium.freecodecamp.com/5-000-developers-talk-about-their-salaries-d13ddbb17fb8#.s0lpd65o3)
+[O'Reilly 2016 Developer Salary Survey](https://medium.freecodecamp.com/5-000-developers-talk-about-their-salaries-d13ddbb17fb8#.s0lpd65o3) Downloadable dataset [here](http://stackoverflow.com/research)
 
 
 ## Great insights here:
