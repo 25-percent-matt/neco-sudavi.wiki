@@ -1,6 +1,7 @@
 ## Interesting datavis examples we may want to emulate
 
-[The original](https://medium.freecodecamp.com/we-asked-15-000-people-who-they-are-and-how-theyre-learning-to-code-4104e29b2781#.llui4ev17) I like how they include info like "9048 out of 14599 people answered this question" 
+[The original](https://medium.freecodecamp.com/we-asked-15-000-people-who-they-are-and-how-theyre-learning-to-code-4104e29b2781#.llui4ev17) 
+I like how they include info like "9048 out of 14599 people answered this question" 
 
 [Sequences sunburst](http://bl.ocks.org/kerryrodden/7090426)
 
