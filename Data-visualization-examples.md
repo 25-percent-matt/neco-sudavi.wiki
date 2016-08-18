@@ -5,3 +5,7 @@
 [Convert page into bubbles](http://www.infocaptor.com/bubble-my-page) &larr; For data, not words
 
 [D3 chart builder](https://my.infocaptor.com/free_data_visualization.php)
+
+[Crossfilter](http://square.github.io/crossfilter/)
+
+[Trulia trends](http://www.trulia.com/vis/metro-movers/) &larr; Nice way to show relationships
