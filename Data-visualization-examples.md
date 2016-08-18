@@ -27,3 +27,7 @@
 [Infographic Style Dashboard](http://data-ink.com/?p=452)
 
 [Even more dashboard examples](http://keen.github.io/dashboards/examples/)
+
+[US Map Dashboard Example](http://roadtolarissa.com/twisters/)
+
+[Filterable line graph](http://roadtolarissa.com/unemployment/)
