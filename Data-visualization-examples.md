@@ -11,3 +11,5 @@
 [Trulia trends](http://www.trulia.com/vis/metro-movers/) &larr; Nice way to show relationships
 
 [What makes us happy?](http://charts.animateddata.co.uk/whatmakesushappy/) Nice interface
+
+[Journals](http://neuralengr.com/asifr/journals/) Nice use of color & size
