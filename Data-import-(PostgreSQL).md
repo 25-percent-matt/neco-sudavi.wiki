@@ -10,5 +10,17 @@ Note: there are 2 examples here, scroll down for the second one
 
 22,0,,,,,,,,,"between 100,000 and 1 million",,,,,,,,,,,,,,,,,90,"United States of America","United States of America","food and beverage",,"Employed for wages",,50000,,"male",,0,0,1,,0,,,30,"323e5a113644d18185c743c241407754","a8cd67193184084b1e32b362225bf280",15000,0,0,0,1,"Within the next 6 months","work for a startup",1,"Front-End Web Developer",,"in an office with other developers","English",,20,"2","d048ac774d","2016-03-29 21:27:09","2016-03-29 21:24:59","2016-03-29 21:29:10","2016-03-29 21:27:14",,,,,,,,,,"Front-end happy hour",,,,,,,,,,,1,,,,1,,,,,,,,,,,,,,,1,,,"some college credit, no degree",,
 
+
+***
+
+
 ### Syntax (surveymetadata)
 	COPY surveymetadata("fieldName", "fieldLabel", "numOfResponses", "responsePercent", "fieldGrouping") FROM '/Users/Shared/surveymetadata.csv' DELIMITER ',' CSV;
+
+### Sample data
+
+"Age","Age",13613,87.15,
+"AttendedBootcamp","Attended Bootcamp",15380,98.46,
+"BootcampFinish","Finished Bootcamp",933,5.97,
+"BootcampFullJobAfter","Post-Bootcamp Fulltime Job",635,4.07,
+"BootcampLoanYesNo","Bootcamp Loan",934,5.98,
