@@ -17,3 +17,5 @@
 [Several examples at once](http://hijiangtao.github.io/ss-vis-component/) &larr; Sensor Latency Monitor is particularly attractive
 
 [Airbnb Viz](http://insideairbnb.com/los-angeles/) - Maybe something else instead of the map? The scrolling sidebar on the right looks nice.
+
+[An example using the same survey data](http://evaristoc.github.io/viz_exer/chartandpie/)
