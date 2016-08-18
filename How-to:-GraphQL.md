@@ -10,7 +10,7 @@ this will install project dependencies
 Loads a `config.json`
 
 4. See our [DB Setup](https://github.com/25-percent-matt/neco-sudavi/wiki/DB-setup-and-data-import) page to setup database
-* **Important:** You'll need to set up the `config.json` file to connect to your DB. 
+ * **Important:** You'll need to set up the `config.json` file to connect to your DB. 
 
 5. run `nodemon server.js`
 
