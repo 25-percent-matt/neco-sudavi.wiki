@@ -19,3 +19,5 @@
 [Airbnb Viz](http://insideairbnb.com/los-angeles/) - Maybe something else instead of the map? The scrolling sidebar on the right looks nice.
 
 [An example using the same survey data](http://evaristoc.github.io/viz_exer/chartandpie/)
+
+[Four Great Data Dashboard Platforms] (http://www.programmableweb.com/news/four-great-data-dashboard-platforms-ducksboard-geckoboard-klipfolio-and-leftronic/brief/2014/03/28)
