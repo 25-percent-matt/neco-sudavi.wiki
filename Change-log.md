@@ -1,3 +1,16 @@
+2016-08-18 2:55pm
+
+### Files changed:
+
+* schema.js
+* migrations/20160819004006-create_surveymetadata_table.js 
+* surveymetadata.csv
+
+### Change notes: 
+
+* Added metadata table with field labels, record counts, % of total responses
+* Updated wiki to include info on importing data for the metadata table
+
 2016-08-10 2:55pm
 
 ### Files changed: 
