@@ -2,6 +2,11 @@
 
 _Post updates & date here_
 
+**2016-08-18 2:55pm**
+
+* Added metadata table with field labels, record counts, % of total responses
+* Updated wiki to include info on importing data for the metadata table
+
 **8/13/16 9:45am**
 
 * As of last night, pushed changes for basic layout of front page
