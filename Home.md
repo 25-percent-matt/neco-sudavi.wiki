@@ -4,7 +4,7 @@ _Post updates & date here_
 
 **2016-08-18 2:55pm**
 
-* Added [metadata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveymetadata) with field labels, record counts, % of total responses. This is very similar to the [data completeness](https://github.com/25-percent-matt/neco-sudavi/wiki/) chart.
+* Added [metadata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveymetadata) `surveymetadata` with field labels, record counts, % of total responses. This is very similar to the [data completeness](https://github.com/25-percent-matt/neco-sudavi/wiki/) chart. Also added to /models directory.
 * Updated wiki to include info on [importing data for the metadata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-import-(PostgreSQL)).
 
 **8/13/16 9:45am**
