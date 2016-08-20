@@ -3,8 +3,10 @@ index.html needs a new div added for a new chart, this chart will show up on bot
       <div id="majorChart" class="individualCharts" ng-show="!showHide && pageNumber === 1"" ng-click="loadBigFunction('>>>>>>>New show name, matches $scope.chartName<<<<<<<<')">
 
       <div ng-show=">>>>>>>New show name, matches $scope.chartName<<<<<<<<" ng-click="returnHome()"id=">>>>>>New Id<<<<<<<<"></div>
-
-
+.
+.
+.
+.
 /public/chartData/chart_pie.js needs a new variables and a function call with these 2 parameters, query name and the bindto call (used by c3 to assign the chart to a div)
 
     var chartDegreeBig = makeGraphPrimary('SchoolDegree', '#chartDegreeBig');
