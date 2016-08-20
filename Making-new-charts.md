@@ -1,8 +1,7 @@
 index.html needs a new div added for a new chart, this chart will show up on both the main page and when clicked, the big chart
 
       <div id="majorChart" class="individualCharts" ng-show="!showHide && pageNumber === 1"" ng-click="loadBigFunction('>>>>>>>New show name, matches $scope.chartName<<<<<<<<')">
-        <h4>Major</h4>
-      </div>
+
       <div ng-show=">>>>>>>New show name, matches $scope.chartName<<<<<<<<" ng-click="returnHome()"id=">>>>>>New Id<<<<<<<<"></div>
 
 
