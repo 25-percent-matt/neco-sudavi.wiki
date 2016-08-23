@@ -1,5 +1,5 @@
 Do these steps in order:
-
+*sequelize-cli needs to be installed
 1. Run script that creates the postgres DB & user.
     
     `> psql  ->  postgres command line`  
