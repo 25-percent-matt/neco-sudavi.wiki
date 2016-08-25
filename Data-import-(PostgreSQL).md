@@ -31,7 +31,7 @@ Note: there are 2 examples here, scroll down for the second one
 
 ### Syntax (projections)
 
-`COPY projections("stfips", "areaname", "occupationcode", "occupationname", "baseyear", "base", "projyear", "proj", "change", "percentchange", "avgannualopenings") FROM '[filepath]/ShortTermExport.csv' DELIMITER ',' CSV HEADER;`
+	COPY projections("stfips", "areaname", "occupationcode", "occupationname", "baseyear", "base", "projyear", "proj", "change", "percentchange", "avgannualopenings") FROM '[filepath]/ShortTermExport.csv' DELIMITER ',' CSV HEADER;
 
 ### Sample data
 
