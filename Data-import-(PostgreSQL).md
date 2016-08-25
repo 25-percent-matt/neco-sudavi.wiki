@@ -31,14 +31,12 @@ Note: there are 2 examples here, scroll down for the second one
 
 ### Syntax (projections)
 
-	COPY projections("stfips", "areaname", "occupationcode", "occupationname", "baseyear", "base", "projyear", "proj", "change", "percentchange", "avgannualopenings") FROM '[filepath]/ShortTermExport.csv' DELIMITER ',' CSV HEADER;
+	COPY projections("stfips", "areaname", "occupationcode", "occupationname", "baseyear", "base", "projyear", "proj", "change", "percentchange", "avgannualopenings", "population") FROM '[filepath]/ShortTermExport.csv' DELIMITER ',' CSV;
 
 ### Sample data
 
-STFIPS,AreaName,OccupationCode,OccupationName,BaseYear,Base,ProjYear,Proj,Change,PercentChange,AvgAnnualOpenings
+1,Alabama,15-1132,"Software Developers, Applications",2015,3910,2017,4150,240,6.1,170,4858979
 
-1,Alabama,15-1132,"Software Developers, Applications",2015,3910,2017,4150,240,6.1,170
+2,Alaska,15-1132,"Software Developers, Applications",2015,200,2017,200,0,-1.0,0,738432
 
-2,Alaska,15-1132,"Software Developers, Applications",2015,200,2017,200,0,-1.0,0
-
-4,Arizona,15-1132,"Software Developers, Applications",2015,13910,2017,14720,810,5.8,580
+4,Arizona,15-1132,"Software Developers, Applications",2015,13910,2017,14720,810,5.8,580,6828065
