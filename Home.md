@@ -7,7 +7,7 @@ _Post updates & date here_
 **2016-08-25 11:15am**
 
 * Fixed null values in chart data
-* New domain: newcoders.tech
+* New domain: [newcoders.tech](http://newcoders.tech/)
 * Fresh styling
 
 **2016-08-24**
