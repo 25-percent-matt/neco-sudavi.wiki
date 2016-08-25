@@ -4,6 +4,16 @@
 
 _Post updates & date here_
 
+**2016-08-25 11:15am**
+
+* Fixed null values in chart data
+* New domain: newcoders.tech
+* Fresh styling
+
+**2016-08-24**
+
+* Added Projections table to include BLS data
+
 **2016-08-18 2:55pm**
 
 * Added [metadata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveymetadata) `surveymetadata` with field labels, record counts, % of total responses. This is very similar to the [data completeness](https://github.com/25-percent-matt/neco-sudavi/wiki/) chart. Also added to /models directory.
