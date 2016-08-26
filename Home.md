@@ -33,11 +33,11 @@ _Post updates & date here_
 
 **Documentation**
 
-* [Change log](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Change-log)
-* [Data completeness](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Data-completeness)
-* [Field definitions](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Field-definitions)
-* [Gotchas](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Gotchas)
-* [D3 Resources](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/D3-Resources)
+* [Change log](https://github.com/25-percent-matt/neco-sudavi/wiki/Change-log)
+* [Data completeness](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-completeness)
+* [Field definitions](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions)
+* [Gotchas](https://github.com/25-percent-matt/neco-sudavi/wiki/Gotchas)
+* [D3 Resources](https://github.com/25-percent-matt/neco-sudavi/wiki/D3-Resources)
 
 **Team**
 * New team channel: '25_percent_matt'
