@@ -5,4 +5,4 @@
 
 ### GraphQL
 
-* GraphQL needs parameters on which columns to receive as results. To enable the `app.use('/chartQuery/:id'` dynamic link in server.js, the queries in queries.js return columns called "Response" (response to the survey question) and "Count" (the tally of each response). Additional queries called the same way will need the same 2 columns with the same data types.
+* GraphQL needs parameters on which columns to receive as results. To enable the `app.use('/chartQuery/:id'` dynamic link in server.js, the queries in queries.js return columns called _**Response**_ (response to the survey question) and _**Count**_ (the tally of each response). Additional queries called the same way will need the same 2 columns with the same data types.
