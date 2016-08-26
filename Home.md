@@ -4,6 +4,13 @@
 
 _Post updates & date here_
 
+**2016-08-25 7:15pm**
+
+* Aggregate queries for charts now in separate file queries.js
+* schema.js refactored to call queries & pull from DB
+* Server.js refactored to minimalize business logic and use graphql & sequelized queries to build charts
+* [newcoders.tech](http://newcoders.tech/) updated with current build
+
 **2016-08-25 11:15am**
 
 * Fixed null values in chart data (server.js)
