@@ -8,7 +8,7 @@ _Post updates & date here_
 
 * Fixed null values in chart data
 * New domain: [newcoders.tech](http://newcoders.tech/)
-* Fresh styling
+* Funky-fresh styling
 
 **2016-08-24**
 
