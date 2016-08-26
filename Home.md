@@ -19,7 +19,7 @@ _Post updates & date here_
 
 **2016-08-24**
 
-* Added [Projections table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-projections) to include BLS data
+* Added [Projections table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-projections) to include BLS data. **This is a dependency for some sequelize functions.**
 
 **2016-08-18 2:55pm**
 
