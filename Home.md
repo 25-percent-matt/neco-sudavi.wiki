@@ -6,7 +6,7 @@ _Post updates & date here_
 
 **2016-08-25 11:15am**
 
-* Fixed null values in chart data
+* Fixed null values in chart data (server.js)
 * New domain: [newcoders.tech](http://newcoders.tech/)
 * Funky-fresh styling
 
