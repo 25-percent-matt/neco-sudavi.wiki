@@ -1,3 +1,7 @@
+Primary data source. There's also [metadata](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveymetadata) on response totals and [supplemental data](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-projections) from the [Bureau of Labor Statistics](http://www.bls.gov/).
+
+[Instructions for importing the data are here](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-import-(PostgreSQL)) 
+
  Field | Data type | Parameters | Notes
  --- | --- | --- | ---
  id | INTEGER | autoIncrement: true | primary key
