@@ -1,3 +1,5 @@
+Additional data from the [Bureau of Labor Statistics](http://www.bls.gov/)
+
 Field | Data type | Parameters | Notes
  --- | --- | --- | ---
 stfips | INTEGER | autoIncrement: true | primary key
