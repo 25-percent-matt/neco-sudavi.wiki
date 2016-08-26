@@ -43,6 +43,7 @@ _Post updates & date here_
 * [Change log](https://github.com/25-percent-matt/neco-sudavi/wiki/Change-log)
 * [Data completeness](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-completeness)
 * Field definitions: [surveydata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveydata), [surveymetadata table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-surveymetadata), [projections table](https://github.com/25-percent-matt/neco-sudavi/wiki/Field-definitions:-projections)
+* [How to import data](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-import-(PostgreSQL))
 * [Gotchas](https://github.com/25-percent-matt/neco-sudavi/wiki/Gotchas)
 * [D3 Resources](https://github.com/25-percent-matt/neco-sudavi/wiki/D3-Resources)
 
