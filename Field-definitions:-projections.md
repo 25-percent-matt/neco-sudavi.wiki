@@ -1,4 +1,4 @@
-Additional data from the [Bureau of Labor Statistics](http://www.bls.gov/)
+Additional data from the [Bureau of Labor Statistics](http://www.bls.gov/). [Instructions for importing the data are here](https://github.com/25-percent-matt/neco-sudavi/wiki/Data-import-(PostgreSQL)) 
 
 Field | Data type | Parameters | Notes
  --- | --- | --- | ---
