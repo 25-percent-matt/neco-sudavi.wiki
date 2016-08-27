@@ -4,6 +4,13 @@
 
 _Post updates & date here_
 
+**2016-08-26 7:45pm**
+
+* **URGENT:** Need to fix digitalocean deployment
+* Fade-in effect on bio polaroids
+* Personal bios done, minor styling still needed
+* Live updating for state entry field changed to dropdown menu
+
 **2016-08-25 7:15pm**
 
 * Aggregate queries for charts now in separate file queries.js
